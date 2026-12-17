@@ -3,8 +3,9 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import About from './components/About';
-import Skills from './components/Skills';
+import SkillsAndTools from './components/SkillsAndTools';
 import Projects from './components/Projects';
+import Education from './components/Education';
 import Footer from './components/Footer';
 import Loader from './components/Loader';
 
@@ -18,7 +19,7 @@ function App() {
       </AnimatePresence>
 
       {!isLoading && (
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8 }}
@@ -27,13 +28,14 @@ function App() {
           <Header />
           <main>
             <About />
-            <Skills />
+            <SkillsAndTools />
+            <Education />
             <Projects />
           </main>
           <Footer />
         </motion.div>
       )}
-      
+
       <Analytics />
     </>
   );
