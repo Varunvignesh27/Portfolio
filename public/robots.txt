@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://varunvignesh.me/sitemap.xml
