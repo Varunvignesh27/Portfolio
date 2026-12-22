@@ -38,7 +38,7 @@ function App() {
           </main>
           <Footer />
           {isDecemberSecondHalf && (
-            <div className="fixed inset-0 z-40 pointer-events-none">
+            <div className="fixed inset-0 z-[60] pointer-events-none">
               <PixelSnow
                 color="#ffffff"
                 variant="round"
